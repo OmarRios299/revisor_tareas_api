@@ -1,0 +1,42 @@
+﻿Taller de ejemplo — Uso de IA en proyectos educativos
+
+Presenta: Ana Estudiante Demo
+Docente: Prof. Docente Demo
+Ciudad Ejemplo, septiembre 2025
+
+--- PROMPT EDUCATIVO ---
+
+Actúa como diseñador instruccional. Genera una planeación didáctica para secundaria
+sobre el ciclo del agua. Incluye:
+- Nivel educativo: secundaria, primer grado
+- Asignatura: ciencias naturales
+- Enfoque metodológico: aprendizaje basado en proyectos
+- Formato: tres secciones (inicio, desarrollo, cierre) con actividades concretas
+
+--- REFLEXIÓN ---
+
+Esta reflexión es un texto sintético de prueba para validar el evaluador automático.
+No contiene datos reales de alumnos ni instituciones.
+
+La inteligencia artificial puede apoyar la planeación docente al proponer secuencias
+de actividades, recursos y estrategias de evaluación. Sin embargo, el docente debe
+revisar cada propuesta para adaptarla al contexto del grupo, considerar la diversidad
+de ritmos de aprendizaje y garantizar que las actividades sean inclusivas y pertinentes.
+
+En mi práctica simulada, ajustaría la planeación generada incorporando ejemplos locales,
+reduciendo la carga de lectura para estudiantes con dificultades y añadiendo un
+producto final tangible que permita evidenciar aprendizajes. También revisaría el
+lenguaje para asegurar claridad y coherencia con los objetivos del programa.
+
+Comparando con una planeación elaborada manualmente, la versión asistida por IA acelera
+la estructuración inicial, pero requiere validación crítica. La IA no sustituye el
+criterio pedagógico ni la empatía docente; funciona mejor como copiloto que acorta
+tareas repetitivas y sugiere alternativas que luego debo filtrar según mi experiencia.
+
+Finalmente, considero importante establecer límites éticos: no compartir datos personales
+de estudiantes con herramientas externas, verificar sesgos en las recomendaciones y
+documentar qué partes fueron generadas automáticamente. La integración responsable de
+IA implica formación continua, revisión humana y transparencia con el grupo.
+
+Referencias de ejemplo:
+Autor, A. (2024). Guía ficticia sobre IA en educación. Editorial Demo.

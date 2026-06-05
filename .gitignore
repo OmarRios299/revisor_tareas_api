@@ -1,0 +1,29 @@
+# Entorno
+venv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+
+# Base de datos local
+*.db
+*.sqlite3
+
+# Archivos de prueba
+entregas_tmp/
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
